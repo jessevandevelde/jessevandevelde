@@ -1,8 +1,40 @@
-- 👋 Hi, I’m @jessevandevelde
-- 🌱 I’m currently using my skills to help a lot of people
-- I love going to concerts
+# Hi, I'm Jesse 👋
 
-<!---
-jessevandevelde/jessevandevelde is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an 18-year-old Software Developer student from the Netherlands, focused on building modern web applications.
+
+## About Me
+
+* Studying Software Development at ROC Midden Nederland
+* Mainly working with Angular, TypeScript and Node.js
+* Interested in front-end development and clean UI design
+* Currently improving my back-end and database skills
+* I enjoy learning by building real projects
+
+## Tech Stack
+
+### Front End
+
+* HTML
+* CSS / SCSS
+* JavaScript
+* TypeScript
+* Angular
+* NgRx
+
+### Back End
+
+* Node.js
+* Express
+* PHP
+* MySQL
+* Prisma
+
+### Tools
+
+* Git
+* GitHub
+* Figma
+* Visual Studio Code
+* Postman
+
+Feel free to look through my repositories and follow my progress.
